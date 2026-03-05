@@ -1,0 +1,98 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    background:#efefef;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+/* container */
+.login-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* login card */
+.login-box{
+    background:#f7f7f7;
+    padding:40px;
+    width:320px;
+    border-radius:20px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.login-box h2{
+    margin-bottom:30px;
+    letter-spacing:2px;
+}
+
+/* input groups */
+.input-group{
+    display:flex;
+    align-items:center;
+    border-bottom:1px solid #aaa;
+    margin-bottom:20px;
+}
+
+.input-group i{
+    margin-right:10px;
+    color:#333;
+}
+
+.input-group input{
+    border:none;
+    outline:none;
+    background:transparent;
+    padding:10px;
+    width:100%;
+}
+
+/* options row */
+.options{
+    display:flex;
+    justify-content:space-between;
+    font-size:13px;
+    margin-bottom:25px;
+}
+
+.options a{
+    text-decoration:none;
+    color:#555;
+}
+
+/* button */
+button{
+    width:100%;
+    padding:12px;
+    border-radius:25px;
+    border:2px solid black;
+    background:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:black;
+    color:white;
+}
+
+/* media query for mobile */
+@media (max-width:400px){
+    .login-box{
+        width:90%;
+        padding:30px;
+    }
+}
+
+.input-group{
+    display:flex;
+    align-items:center;
+}
+
+.input-group i{
+    cursor:pointer;
+}
